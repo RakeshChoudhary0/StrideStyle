@@ -15,6 +15,40 @@ const nextConfig: NextConfig = {
       },
     },
   },
+
+  allowedDevOrigins: ["192.168.234.226"],
+
+  images: {
+    remotePatterns: [
+      {
+        protocol: "http",
+        hostname: "googleusercontent.com",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "*.googleusercontent.com",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+      },
+      {
+        protocol: "https",
+        hostname: "cloudflare-ipfs.com",
+        pathname: "/**",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
