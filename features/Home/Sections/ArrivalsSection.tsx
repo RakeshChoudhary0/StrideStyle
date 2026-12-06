@@ -24,7 +24,7 @@ const ArrivalsSection = () => {
   return (
     <section
       aria-label="New Arrivals"
-      className="w-full bg-white text-zinc-950 select-none border-b border-zinc-200 antialiased"
+      className="w-full bg-white text-zinc-950 select-none  "
     >
       <div className="w-full max-w-[1440px] mx-auto px-4 md:px-6 lg:px-12 py-12 md:py-20">
         {/* Editorial Left-Aligned Header (Matches Hero, Category & Deals Sections) */}

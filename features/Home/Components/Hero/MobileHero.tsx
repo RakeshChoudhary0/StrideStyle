@@ -18,11 +18,11 @@ const MobileHero = () => {
     : "";
 
   const featuredUrl = featuredProduct?.slug
-    ? `/product/${featuredProduct.slug}`
-    : "/shop";
+    ? `/store/${featuredProduct.slug}`
+    : "/store";
 
   return (
-    <div className="w-full bg-white pt-3 pb-8">
+    <div className="w-full bg-white pt-3 pb-8 antialiased">
       {/* Main Editorial Hero Card */}
       <div className="px-4">
         <div className="relative w-full h-[76vh] min-h-[500px] max-h-[660px] rounded-3xl overflow-hidden bg-zinc-900 border border-zinc-200">
@@ -69,9 +69,11 @@ const MobileHero = () => {
                     </p>
                   </div>
                   <div className="flex items-center gap-2 shrink-0">
-                    <span className="text-xs font-black text-zinc-950">
-                      {displayPrice}
-                    </span>
+                    {displayPrice && (
+                      <span className="text-xs font-black text-zinc-950">
+                        {displayPrice}
+                      </span>
+                    )}
                     <span className="w-7 h-7 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-950">
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </span>
@@ -80,17 +82,17 @@ const MobileHero = () => {
               )}
 
               <Link
-                href="/shop"
+                href="/store"
                 className="w-full flex items-center justify-center gap-2 py-4 bg-zinc-950 text-white text-xs font-bold tracking-[0.2em] uppercase rounded-2xl active:scale-[0.98] transition-transform border border-white/15 shadow-xl"
               >
-                EXPLORE COLLECTION
+                EXPLORE STORE
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>
           </div>
         </div>
 
-        {/* Compact Technical Spec Strip (Mirrors DesktopHero) */}
+        {/* Compact Technical Spec Strip */}
         <div className="grid grid-cols-3 divide-x divide-zinc-200 mt-5 pt-4 border-t border-zinc-100 text-center">
           <div className="px-2">
             <p className="text-[8px] font-bold uppercase tracking-[0.16em] text-zinc-400">

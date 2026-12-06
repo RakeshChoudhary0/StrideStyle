@@ -19,11 +19,14 @@ const DesktopHero = () => {
     ? `₹${featuredProduct.salePrice.toLocaleString("en-IN")}`
     : "";
   const featuredUrl = featuredProduct?.slug
-    ? `/product/${featuredProduct.slug}`
-    : "/shop";
+    ? `/store/${featuredProduct.slug}`
+    : "/store";
+  const secondaryUrl = secondaryProduct?.slug
+    ? `/store/${secondaryProduct.slug}`
+    : "/store";
 
   return (
-    <div className="w-full bg-white text-zinc-950 select-none pt-14 pb-16 lg:py-20 overflow-hidden">
+    <div className="w-full bg-white text-zinc-950 select-none pt-14 pb-16 lg:py-20 overflow-hidden antialiased">
       <div className="w-full max-w-[1440px] mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Typography, Dual CTAs & Architectural Specs */}
@@ -31,7 +34,7 @@ const DesktopHero = () => {
             <div>
               {/* Eyebrow Tag */}
               <div className="inline-flex items-center gap-2 px-3 py-1 bg-zinc-100 border border-zinc-200 mb-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-zinc-950 animate-pulse" />
+                <span className="w-1.5 h-1.5 rounded-full bg-zinc-950" />
                 <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-zinc-700">
                   {collectionLabel}
                 </span>
@@ -53,16 +56,16 @@ const DesktopHero = () => {
               {/* Dual Action Buttons */}
               <div className="flex flex-wrap items-center gap-4">
                 <Link
-                  href="/shop"
-                  className="group inline-flex items-center gap-3 px-8 py-4 bg-zinc-950 text-white text-xs font-bold tracking-[0.2em] uppercase transition-all duration-300 border border-zinc-950 hover:bg-white hover:text-zinc-950"
+                  href="/store"
+                  className="group inline-flex items-center gap-3 px-8 py-4 bg-zinc-950 text-white text-xs font-bold tracking-[0.2em] uppercase transition-colors duration-200 border border-zinc-950 hover:bg-zinc-800"
                 >
-                  EXPLORE COLLECTION
-                  <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  EXPLORE STORE
+                  <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
 
                 <Link
                   href={featuredUrl}
-                  className="px-8 py-4 bg-transparent text-zinc-950 text-xs font-bold tracking-[0.2em] uppercase transition-colors duration-200 border border-zinc-300 hover:border-zinc-950"
+                  className="px-8 py-4 bg-white text-zinc-950 text-xs font-bold tracking-[0.2em] uppercase transition-colors duration-200 border border-zinc-300 hover:border-zinc-950"
                 >
                   SHOP FEATURED PIECE
                 </Link>
@@ -98,14 +101,10 @@ const DesktopHero = () => {
                 </div>
               </div>
 
-              {/* Mini Lookbook Thumbnail Pill (if secondary image exists) */}
+              {/* Mini Lookbook Thumbnail Pill */}
               {secondaryImage && (
                 <Link
-                  href={
-                    secondaryProduct?.slug
-                      ? `/product/${secondaryProduct.slug}`
-                      : "/new-arrivals"
-                  }
+                  href={secondaryUrl}
                   className="hidden xl:flex items-center gap-3 pl-6 border-l border-zinc-200 group shrink-0"
                 >
                   <div className="relative w-12 h-14 bg-zinc-100 overflow-hidden border border-zinc-200">
@@ -168,9 +167,11 @@ const DesktopHero = () => {
                     </p>
                   </div>
                   <div className="flex items-center gap-3 shrink-0">
-                    <span className="text-sm font-black text-zinc-950">
-                      {displayPrice}
-                    </span>
+                    {displayPrice && (
+                      <span className="text-sm font-black text-zinc-950">
+                        {displayPrice}
+                      </span>
+                    )}
                     <span className="w-8 h-8 bg-zinc-950 text-white flex items-center justify-center">
                       <ArrowUpRight className="w-4 h-4" />
                     </span>

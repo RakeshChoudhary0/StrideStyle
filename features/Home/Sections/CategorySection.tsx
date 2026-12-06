@@ -8,7 +8,7 @@ const CategorySection = () => {
   return (
     <section
       aria-label="Shop by category"
-      className="w-full bg-white text-zinc-950 select-none antialiased border-b border-zinc-200"
+      className="w-full bg-white text-zinc-950 select-none antialiased "
     >
       <div className="block md:hidden w-full">
         <MobileCategory />

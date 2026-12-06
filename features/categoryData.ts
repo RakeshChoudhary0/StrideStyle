@@ -1,7 +1,7 @@
 export interface CategoryCardType {
   id: string;
   title: string;
-  categorySlug: string; // Dynamic path param used for subfolder matching
+  categorySlug: string; // Query param value used for /store?category=...
   gender: "mens" | "womens" | "unisex";
   type: "Topwear" | "Bottomwear" | "Footwear" | "Accessories";
   style: string;
@@ -19,19 +19,19 @@ export const categories: CategoryCardType[] = [
     type: "Topwear",
     style: "Regular Fit",
     count: "18 Items",
-    linkUrl: "/shop/tshirts",
+    linkUrl: "/store?category=tshirts",
     imgUrl:
       "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600&auto=format&fit=crop&q=80",
   },
   {
     id: "trackpants-cargos",
     title: "Trackpants & Cargos",
-    categorySlug: "pants",
+    categorySlug: "trackpants",
     gender: "mens",
     type: "Bottomwear",
     style: "Cargo",
     count: "12 Items",
-    linkUrl: "/shop/pants",
+    linkUrl: "/store?category=trackpants",
     imgUrl:
       "https://images.unsplash.com/photo-1551854838-212c50b4c184?w=600&auto=format&fit=crop&q=80",
   },
@@ -43,7 +43,7 @@ export const categories: CategoryCardType[] = [
     type: "Topwear",
     style: "Graphic",
     count: "24 Items",
-    linkUrl: "/shop/graphic-tees",
+    linkUrl: "/store?category=graphic-tees",
     imgUrl:
       "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&auto=format&fit=crop&q=80",
   },
@@ -55,7 +55,7 @@ export const categories: CategoryCardType[] = [
     type: "Topwear",
     style: "Oversized",
     count: "9 Items",
-    linkUrl: "/shop/hoodies",
+    linkUrl: "/store?category=hoodies",
     imgUrl:
       "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&auto=format&fit=crop&q=80",
   },
