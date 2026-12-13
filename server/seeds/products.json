@@ -1,0 +1,282 @@
+[
+  {
+    "_id": "par-1",
+    "name": "Heavyweight Oversized Hoodie",
+    "description": "Crafted from 460 GSM 100% organic French terry with dropped shoulders, double-lined hood, and subtle tonal chest embroidery. Pre-shrunk for a structured boxy silhouette built for Indian winters and AC studios.",
+    "parentSlug": "heavyweight-oversized-hoodie",
+    "categorySlug": "hoodies",
+    "gender": "mens",
+    "type": "Topwear",
+    "style": "Oversized",
+    "totalColors": [
+      {
+        "colorName": "Pitch Black",
+        "hex": "#141416",
+        "productSlug": "heavyweight-oversized-hoodie-pitch-black"
+      },
+      {
+        "colorName": "Off-White",
+        "hex": "#EAE6DF",
+        "productSlug": "heavyweight-oversized-hoodie-off-white"
+      },
+      {
+        "colorName": "Chocolate Brown",
+        "hex": "#4A3228",
+        "productSlug": "heavyweight-oversized-hoodie-chocolate-brown"
+      }
+    ],
+    "isFeatured": true,
+    "status": "published",
+    "createdAt": "2026-02-10T10:00:00.000Z"
+  },
+  {
+    "_id": "par-2",
+    "name": "Classic Drop-Tail Tee",
+    "description": "240 GSM enzyme-washed single jersey cotton tee featuring a curved drop-tail hem, thick 1.2-inch ribbed crew neck, and relaxed sleeve drape.",
+    "parentSlug": "classic-drop-tail-tee",
+    "categorySlug": "tshirts",
+    "gender": "mens",
+    "type": "Topwear",
+    "style": "Regular Fit",
+    "totalColors": [
+      {
+        "colorName": "Vintage Grey",
+        "hex": "#5C6368",
+        "productSlug": "classic-drop-tail-tee-vintage-grey"
+      },
+      {
+        "colorName": "Navy Blue",
+        "hex": "#1E2D47",
+        "productSlug": "classic-drop-tail-tee-navy-blue"
+      },
+      {
+        "colorName": "Burgundy",
+        "hex": "#6E2330",
+        "productSlug": "classic-drop-tail-tee-burgundy"
+      }
+    ],
+    "isFeatured": true,
+    "status": "published",
+    "createdAt": "2026-02-18T11:30:00.000Z"
+  },
+  {
+    "_id": "par-3",
+    "name": "Tactical Utility Cargo Pants",
+    "description": "Six-pocket ripstop cotton cargo trousers with articulated knee pleats, concealed snap flaps, and adjustable ankle toggle cords.",
+    "parentSlug": "tactical-utility-cargo-pants",
+    "categorySlug": "cargos",
+    "gender": "unisex",
+    "type": "Bottomwear",
+    "style": "Relaxed Tapered",
+    "totalColors": [
+      {
+        "colorName": "Olive Drab",
+        "hex": "#4D5340",
+        "productSlug": "tactical-utility-cargo-pants-olive-drab"
+      },
+      {
+        "colorName": "Carbon Black",
+        "hex": "#1C1C21",
+        "productSlug": "tactical-utility-cargo-pants-carbon-black"
+      },
+      {
+        "colorName": "Sandstone",
+        "hex": "#B9AA95",
+        "productSlug": "tactical-utility-cargo-pants-sandstone"
+      }
+    ],
+    "isFeatured": true,
+    "status": "published",
+    "createdAt": "2026-03-04T09:15:00.000Z"
+  },
+  {
+    "_id": "par-4",
+    "name": "Studio Wool Varsity Bomber",
+    "description": "Melton wool-blend body paired with textured matte vegan-leather sleeves, striped rib-knit collar, and quilted satin lining.",
+    "parentSlug": "studio-wool-varsity-bomber",
+    "categorySlug": "jackets",
+    "gender": "unisex",
+    "type": "Topwear",
+    "style": "Boxy Cropped",
+    "totalColors": [
+      {
+        "colorName": "Onyx & Cream",
+        "hex": "#17171B",
+        "productSlug": "studio-wool-varsity-bomber-onyx-cream"
+      },
+      {
+        "colorName": "Forest Pine",
+        "hex": "#213D31",
+        "productSlug": "studio-wool-varsity-bomber-forest-pine"
+      }
+    ],
+    "isFeatured": true,
+    "status": "published",
+    "createdAt": "2026-03-19T15:00:00.000Z"
+  },
+  {
+    "_id": "par-5",
+    "name": "Brushed Twill Boxy Overshirt",
+    "description": "Heavy 340 GSM brushed cotton twill overshirt with dual chest utility pockets, horn-finish matte buttons, and straight split hem.",
+    "parentSlug": "brushed-twill-boxy-overshirt",
+    "categorySlug": "shirts",
+    "gender": "mens",
+    "type": "Topwear",
+    "style": "Boxy Relaxed",
+    "totalColors": [
+      {
+        "colorName": "Camel Earth",
+        "hex": "#96693E",
+        "productSlug": "brushed-twill-boxy-overshirt-camel-earth"
+      },
+      {
+        "colorName": "Slate Charcoal",
+        "hex": "#383B42",
+        "productSlug": "brushed-twill-boxy-overshirt-slate-charcoal"
+      },
+      {
+        "colorName": "Sage Mist",
+        "hex": "#768274",
+        "productSlug": "brushed-twill-boxy-overshirt-sage-mist"
+      }
+    ],
+    "isFeatured": false,
+    "status": "published",
+    "createdAt": "2026-04-02T12:00:00.000Z"
+  },
+  {
+    "_id": "par-6",
+    "name": "Apex Loopback Fleece Joggers",
+    "description": "380 GSM loopback cotton joggers engineered with deep zip side pockets, woven drawcord tips, and clean ankle rib cuffs.",
+    "parentSlug": "apex-loopback-fleece-joggers",
+    "categorySlug": "joggers",
+    "gender": "mens",
+    "type": "Bottomwear",
+    "style": "Relaxed Fit",
+    "totalColors": [
+      {
+        "colorName": "Heather Ash",
+        "hex": "#9CA0A6",
+        "productSlug": "apex-loopback-fleece-joggers-heather-ash"
+      },
+      {
+        "colorName": "Midnight Ink",
+        "hex": "#1B2232",
+        "productSlug": "apex-loopback-fleece-joggers-midnight-ink"
+      }
+    ],
+    "isFeatured": false,
+    "status": "published",
+    "createdAt": "2026-04-21T08:45:00.000Z"
+  },
+  {
+    "_id": "par-7",
+    "name": "Acid-Wash Archival Graphic Tee",
+    "description": "Distressed pigment-dyed 260 GSM heavyweight cotton tee with puff-print back typography and drop-shoulder streetwear cut.",
+    "parentSlug": "acid-wash-archival-graphic-tee",
+    "categorySlug": "tshirts",
+    "gender": "unisex",
+    "type": "Topwear",
+    "style": "Oversized",
+    "totalColors": [
+      {
+        "colorName": "Washed Coal",
+        "hex": "#313338",
+        "productSlug": "acid-wash-archival-graphic-tee-washed-coal"
+      },
+      {
+        "colorName": "Terracotta Clay",
+        "hex": "#9C5241",
+        "productSlug": "acid-wash-archival-graphic-tee-terracotta-clay"
+      },
+      {
+        "colorName": "Faded Cobalt",
+        "hex": "#3B5580",
+        "productSlug": "acid-wash-archival-graphic-tee-faded-cobalt"
+      }
+    ],
+    "isFeatured": true,
+    "status": "published",
+    "createdAt": "2026-05-11T13:20:00.000Z"
+  },
+  {
+    "_id": "par-8",
+    "name": "Wide-Leg Carpenter Denim",
+    "description": "13.5 oz rigid raw-wash denim featuring hammer loop detailing, contrast triple-needle topstitching, and wide skate-inspired leg opening.",
+    "parentSlug": "wide-leg-carpenter-denim",
+    "categorySlug": "denim",
+    "gender": "unisex",
+    "type": "Bottomwear",
+    "style": "Wide Baggy",
+    "totalColors": [
+      {
+        "colorName": "Vintage Indigo",
+        "hex": "#364C6E",
+        "productSlug": "wide-leg-carpenter-denim-vintage-indigo"
+      },
+      {
+        "colorName": "Washed Charcoal",
+        "hex": "#2A2B2F",
+        "productSlug": "wide-leg-carpenter-denim-washed-charcoal"
+      }
+    ],
+    "isFeatured": false,
+    "status": "published",
+    "createdAt": "2026-06-15T10:10:00.000Z"
+  },
+  {
+    "_id": "par-9",
+    "name": "Cropped Zip-Up Studio Hoodie",
+    "description": "Structured 420 GSM cropped zip hoodie with dual-way antique silver YKK zipper and clean raw-edge seam panels.",
+    "parentSlug": "cropped-zip-up-studio-hoodie",
+    "categorySlug": "hoodies",
+    "gender": "womens",
+    "type": "Topwear",
+    "style": "Cropped Boxy",
+    "totalColors": [
+      {
+        "colorName": "Oatmeal Melange",
+        "hex": "#D9D2C5",
+        "productSlug": "cropped-zip-up-studio-hoodie-oatmeal-melange"
+      },
+      {
+        "colorName": "Espresso",
+        "hex": "#3B2B26",
+        "productSlug": "cropped-zip-up-studio-hoodie-espresso"
+      },
+      {
+        "colorName": "Muted Sage",
+        "hex": "#7E8C7D",
+        "productSlug": "cropped-zip-up-studio-hoodie-muted-sage"
+      }
+    ],
+    "isFeatured": false,
+    "status": "published",
+    "createdAt": "2026-07-08T16:40:00.000Z"
+  },
+  {
+    "_id": "par-10",
+    "name": "Monsoon Shell Windbreaker",
+    "description": "Water-repellent DWR ripstop nylon shell with mesh venting, storm hood visor, and packable chest pocket. Designed for Mumbai monsoons.",
+    "parentSlug": "monsoon-shell-windbreaker",
+    "categorySlug": "jackets",
+    "gender": "unisex",
+    "type": "Topwear",
+    "style": "Technical Relaxed",
+    "totalColors": [
+      {
+        "colorName": "Storm Slate",
+        "hex": "#3B424D",
+        "productSlug": "monsoon-shell-windbreaker-storm-slate"
+      },
+      {
+        "colorName": "Signal Ochre",
+        "hex": "#C2842D",
+        "productSlug": "monsoon-shell-windbreaker-signal-ochre"
+      }
+    ],
+    "isFeatured": false,
+    "status": "draft",
+    "createdAt": "2026-10-12T11:00:00.000Z"
+  }
+]

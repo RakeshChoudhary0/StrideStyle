@@ -1,0 +1,6 @@
+{
+  "name": "StrideStyle Admin",
+  "description": "Operations, inventory, order fulfillment, and catalog management console for StrideStyle streetwear store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,23 @@
+{
+  "storeName": "StrideStyle",
+  "storeTagline": "Elevated Indian Streetwear & Heavyweight Essentials",
+  "logoUrl": "",
+  "contactEmail": "support@stridestyle.in",
+  "contactPhone": "+91 22 4890 3210",
+  "gstNumber": "27AABCS8912K1Z4",
+  "address": "Unit 14, Lower Parel Creative Loft, Senapati Bapat Marg",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "pincode": "400013",
+  "freeDeliveryThreshold": 1999,
+  "flatShippingFee": 99,
+  "estimatedDeliveryDays": "3–5 business days across Metro India",
+  "enableCOD": true,
+  "enableUPI": true,
+  "enableCard": true,
+  "enableNetBanking": true,
+  "lowStockThreshold": 5,
+  "emailOnNewOrder": true,
+  "emailOnLowStock": true,
+  "dailySummaryEmail": false
+}

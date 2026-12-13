@@ -1,0 +1,5 @@
+# pnpm 11 reads build-script approvals from this file, not from package.json.
+# esbuild needs its postinstall step to install the platform binary used by
+# tsx, drizzle-kit and vitest.
+allowBuilds:
+  esbuild: true

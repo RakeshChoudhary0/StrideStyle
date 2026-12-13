@@ -1,0 +1,1082 @@
+[
+  {
+    "_id": "var-1-1",
+    "parent": "par-1",
+    "name": "Heavyweight Oversized Hoodie - Pitch Black",
+    "slug": "heavyweight-oversized-hoodie-pitch-black",
+    "color": "#141416",
+    "colorName": "Pitch Black",
+    "basePrice": 2999,
+    "salePrice": 2399,
+    "discount": 20,
+    "images": [
+      "/src/assets/images/product_oversized_hoodie_1796915854382.jpg",
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%2095%20C145%2072%20175%2062%20200%2062%20C225%2062%20255%2072%20255%2095%20L305%20118%20L332%20230%20L295%20240%20L278%20165%20L278%20320%20L122%20320%20L122%20165%20L105%20240%20L68%20230%20L95%20118%20Z%22%20fill%3D%22%23141416%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23141416%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23141416%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EPitch%20Black%20%C2%B7%20Back%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 14
+      },
+      {
+        "size": "M",
+        "stock": 26
+      },
+      {
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "stock": 18
+      },
+      {
+        "size": "XXL",
+        "stock": 0
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-1-2",
+    "parent": "par-1",
+    "name": "Heavyweight Oversized Hoodie - Off-White",
+    "slug": "heavyweight-oversized-hoodie-off-white",
+    "color": "#EAE6DF",
+    "colorName": "Off-White",
+    "basePrice": 2999,
+    "salePrice": 2549,
+    "discount": 15,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%2095%20C145%2072%20175%2062%20200%2062%20C225%2062%20255%2072%20255%2095%20L305%20118%20L332%20230%20L295%20240%20L278%20165%20L278%20320%20L122%20320%20L122%20165%20L105%20240%20L68%20230%20L95%20118%20Z%22%20fill%3D%22%23EAE6DF%22%20stroke%3D%22%2327272A%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23EAE6DF%22%20stroke%3D%22%2327272A%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23EAE6DF%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%2318181B%22%3EOff-White%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_oversized_hoodie_1796915854382.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "size": "XXL",
+        "stock": 5
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-1-3",
+    "parent": "par-1",
+    "name": "Heavyweight Oversized Hoodie - Chocolate Brown",
+    "slug": "heavyweight-oversized-hoodie-chocolate-brown",
+    "color": "#4A3228",
+    "colorName": "Chocolate Brown",
+    "basePrice": 2999,
+    "salePrice": 2399,
+    "discount": 20,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%2095%20C145%2072%20175%2062%20200%2062%20C225%2062%20255%2072%20255%2095%20L305%20118%20L332%20230%20L295%20240%20L278%20165%20L278%20320%20L122%20320%20L122%20165%20L105%20240%20L68%20230%20L95%20118%20Z%22%20fill%3D%22%234A3228%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%234A3228%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%234A3228%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EChocolate%20Brown%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_oversized_hoodie_1796915854382.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 12
+      },
+      {
+        "size": "M",
+        "stock": 19
+      },
+      {
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "size": "XL",
+        "stock": 2
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-2-1",
+    "parent": "par-2",
+    "name": "Classic Drop-Tail Tee - Vintage Grey",
+    "slug": "classic-drop-tail-tee-vintage-grey",
+    "color": "#5C6368",
+    "colorName": "Vintage Grey",
+    "basePrice": 1299,
+    "salePrice": 999,
+    "discount": 23,
+    "images": [
+      "/src/assets/images/product_droptail_tee_1796915855518.jpg",
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%2088%20C172%20104%20228%20104%20245%2088%20L322%20122%20L302%20184%20L268%20172%20L268%20318%20L132%20318%20L132%20172%20L98%20184%20L78%20122%20Z%22%20fill%3D%22%235C6368%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%235C6368%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%235C6368%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EVintage%20Grey%20%C2%B7%20Detail%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 24
+      },
+      {
+        "size": "M",
+        "stock": 32
+      },
+      {
+        "size": "L",
+        "stock": 21
+      },
+      {
+        "size": "XL",
+        "stock": 15
+      },
+      {
+        "size": "XXL",
+        "stock": 8
+      }
+    ],
+    "isFreeDelivery": false
+  },
+  {
+    "_id": "var-2-2",
+    "parent": "par-2",
+    "name": "Classic Drop-Tail Tee - Navy Blue",
+    "slug": "classic-drop-tail-tee-navy-blue",
+    "color": "#1E2D47",
+    "colorName": "Navy Blue",
+    "basePrice": 1299,
+    "salePrice": 1039,
+    "discount": 20,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%2088%20C172%20104%20228%20104%20245%2088%20L322%20122%20L302%20184%20L268%20172%20L268%20318%20L132%20318%20L132%20172%20L98%20184%20L78%20122%20Z%22%20fill%3D%22%231E2D47%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%231E2D47%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%231E2D47%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3ENavy%20Blue%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_droptail_tee_1796915855518.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 18
+      },
+      {
+        "size": "M",
+        "stock": 22
+      },
+      {
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "size": "XXL",
+        "stock": 6
+      }
+    ],
+    "isFreeDelivery": false
+  },
+  {
+    "_id": "var-2-3",
+    "parent": "par-2",
+    "name": "Classic Drop-Tail Tee - Burgundy",
+    "slug": "classic-drop-tail-tee-burgundy",
+    "color": "#6E2330",
+    "colorName": "Burgundy",
+    "basePrice": 1299,
+    "salePrice": 1169,
+    "discount": 10,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%2088%20C172%20104%20228%20104%20245%2088%20L322%20122%20L302%20184%20L268%20172%20L268%20318%20L132%20318%20L132%20172%20L98%20184%20L78%20122%20Z%22%20fill%3D%22%236E2330%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%236E2330%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%236E2330%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EBurgundy%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_droptail_tee_1796915855518.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "size": "XL",
+        "stock": 0
+      }
+    ],
+    "isFreeDelivery": false
+  },
+  {
+    "_id": "var-3-1",
+    "parent": "par-3",
+    "name": "Tactical Utility Cargo Pants - Olive Drab",
+    "slug": "tactical-utility-cargo-pants-olive-drab",
+    "color": "#4D5340",
+    "colorName": "Olive Drab",
+    "basePrice": 3299,
+    "salePrice": 2799,
+    "discount": 15,
+    "images": [
+      "/src/assets/images/product_cargo_joggers_1796915855198.jpg",
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M130%2078%20L270%2078%20L286%20322%20L222%20322%20L200%20178%20L178%20322%20L114%20322%20Z%22%20fill%3D%22%234D5340%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%234D5340%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%234D5340%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EOlive%20Drab%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "size": "XXL",
+        "stock": 3
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-3-2",
+    "parent": "par-3",
+    "name": "Tactical Utility Cargo Pants - Carbon Black",
+    "slug": "tactical-utility-cargo-pants-carbon-black",
+    "color": "#1C1C21",
+    "colorName": "Carbon Black",
+    "basePrice": 3299,
+    "salePrice": 2799,
+    "discount": 15,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M130%2078%20L270%2078%20L286%20322%20L222%20322%20L200%20178%20L178%20322%20L114%20322%20Z%22%20fill%3D%22%231C1C21%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%231C1C21%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%231C1C21%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3ECarbon%20Black%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_cargo_joggers_1796915855198.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "stock": 19
+      },
+      {
+        "size": "XL",
+        "stock": 11
+      },
+      {
+        "size": "XXL",
+        "stock": 4
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-3-3",
+    "parent": "par-3",
+    "name": "Tactical Utility Cargo Pants - Sandstone",
+    "slug": "tactical-utility-cargo-pants-sandstone",
+    "color": "#B9AA95",
+    "colorName": "Sandstone",
+    "basePrice": 3299,
+    "salePrice": 2969,
+    "discount": 10,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M130%2078%20L270%2078%20L286%20322%20L222%20322%20L200%20178%20L178%20322%20L114%20322%20Z%22%20fill%3D%22%23B9AA95%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23B9AA95%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23B9AA95%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3ESandstone%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_cargo_joggers_1796915855198.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "size": "XL",
+        "stock": 0
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-4-1",
+    "parent": "par-4",
+    "name": "Studio Wool Varsity Bomber - Onyx & Cream",
+    "slug": "studio-wool-varsity-bomber-onyx-cream",
+    "color": "#17171B",
+    "colorName": "Onyx & Cream",
+    "basePrice": 4999,
+    "salePrice": 4499,
+    "discount": 10,
+    "images": [
+      "/src/assets/images/product_varsity_jacket_1796915856700.jpg",
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%2082%20L250%2082%20L318%20118%20L334%20238%20L294%20246%20L276%20162%20L276%20318%20L124%20318%20L124%20162%20L106%20246%20L66%20238%20L82%20118%20Z%22%20fill%3D%22%2317171B%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%2317171B%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%2317171B%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EOnyx%20%26%20Cream%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 2
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-4-2",
+    "parent": "par-4",
+    "name": "Studio Wool Varsity Bomber - Forest Pine",
+    "slug": "studio-wool-varsity-bomber-forest-pine",
+    "color": "#213D31",
+    "colorName": "Forest Pine",
+    "basePrice": 4999,
+    "salePrice": 4999,
+    "discount": 0,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%2082%20L250%2082%20L318%20118%20L334%20238%20L294%20246%20L276%20162%20L276%20318%20L124%20318%20L124%20162%20L106%20246%20L66%20238%20L82%20118%20Z%22%20fill%3D%22%23213D31%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23213D31%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23213D31%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EForest%20Pine%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_varsity_jacket_1796915856700.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-5-1",
+    "parent": "par-5",
+    "name": "Brushed Twill Boxy Overshirt - Camel Earth",
+    "slug": "brushed-twill-boxy-overshirt-camel-earth",
+    "color": "#96693E",
+    "colorName": "Camel Earth",
+    "basePrice": 2499,
+    "salePrice": 1999,
+    "discount": 20,
+    "images": [
+      "/src/assets/images/product_oxford_overshirt_1796915857519.jpg",
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M156%2080%20L200%2098%20L244%2080%20L316%20116%20L328%20242%20L292%20248%20L274%20164%20L274%20318%20L126%20318%20L126%20164%20L108%20248%20L72%20242%20L84%20116%20Z%22%20fill%3D%22%2396693E%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%2396693E%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%2396693E%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3ECamel%20Earth%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "size": "M",
+        "stock": 18
+      },
+      {
+        "size": "L",
+        "stock": 14
+      },
+      {
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "size": "XXL",
+        "stock": 4
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-5-2",
+    "parent": "par-5",
+    "name": "Brushed Twill Boxy Overshirt - Slate Charcoal",
+    "slug": "brushed-twill-boxy-overshirt-slate-charcoal",
+    "color": "#383B42",
+    "colorName": "Slate Charcoal",
+    "basePrice": 2499,
+    "salePrice": 2124,
+    "discount": 15,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M156%2080%20L200%2098%20L244%2080%20L316%20116%20L328%20242%20L292%20248%20L274%20164%20L274%20318%20L126%20318%20L126%20164%20L108%20248%20L72%20242%20L84%20116%20Z%22%20fill%3D%22%23383B42%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23383B42%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23383B42%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3ESlate%20Charcoal%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_oxford_overshirt_1796915857519.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-5-3",
+    "parent": "par-5",
+    "name": "Brushed Twill Boxy Overshirt - Sage Mist",
+    "slug": "brushed-twill-boxy-overshirt-sage-mist",
+    "color": "#768274",
+    "colorName": "Sage Mist",
+    "basePrice": 2499,
+    "salePrice": 2249,
+    "discount": 10,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M156%2080%20L200%2098%20L244%2080%20L316%20116%20L328%20242%20L292%20248%20L274%20164%20L274%20318%20L126%20318%20L126%20164%20L108%20248%20L72%20242%20L84%20116%20Z%22%20fill%3D%22%23768274%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23768274%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23768274%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3ESage%20Mist%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_oxford_overshirt_1796915857519.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-6-1",
+    "parent": "par-6",
+    "name": "Apex Loopback Fleece Joggers - Heather Ash",
+    "slug": "apex-loopback-fleece-joggers-heather-ash",
+    "color": "#9CA0A6",
+    "colorName": "Heather Ash",
+    "basePrice": 2199,
+    "salePrice": 1759,
+    "discount": 20,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M130%2078%20L270%2078%20L286%20322%20L222%20322%20L200%20178%20L178%20322%20L114%20322%20Z%22%20fill%3D%22%239CA0A6%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%239CA0A6%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%239CA0A6%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EHeather%20Ash%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_cargo_joggers_1796915855198.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 12
+      },
+      {
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "size": "XXL",
+        "stock": 0
+      }
+    ],
+    "isFreeDelivery": false
+  },
+  {
+    "_id": "var-6-2",
+    "parent": "par-6",
+    "name": "Apex Loopback Fleece Joggers - Midnight Ink",
+    "slug": "apex-loopback-fleece-joggers-midnight-ink",
+    "color": "#1B2232",
+    "colorName": "Midnight Ink",
+    "basePrice": 2199,
+    "salePrice": 1869,
+    "discount": 15,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M130%2078%20L270%2078%20L286%20322%20L222%20322%20L200%20178%20L178%20322%20L114%20322%20Z%22%20fill%3D%22%231B2232%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%231B2232%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%231B2232%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EMidnight%20Ink%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_cargo_joggers_1796915855198.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "size": "M",
+        "stock": 18
+      },
+      {
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "isFreeDelivery": false
+  },
+  {
+    "_id": "var-7-1",
+    "parent": "par-7",
+    "name": "Acid-Wash Archival Graphic Tee - Washed Coal",
+    "slug": "acid-wash-archival-graphic-tee-washed-coal",
+    "color": "#313338",
+    "colorName": "Washed Coal",
+    "basePrice": 1499,
+    "salePrice": 1199,
+    "discount": 20,
+    "images": [
+      "/src/assets/images/product_droptail_tee_1796915855518.jpg",
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%2088%20C172%20104%20228%20104%20245%2088%20L322%20122%20L302%20184%20L268%20172%20L268%20318%20L132%20318%20L132%20172%20L98%20184%20L78%20122%20Z%22%20fill%3D%22%23313338%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23313338%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23313338%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EWashed%20Coal%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 18
+      },
+      {
+        "size": "M",
+        "stock": 29
+      },
+      {
+        "size": "L",
+        "stock": 23
+      },
+      {
+        "size": "XL",
+        "stock": 14
+      },
+      {
+        "size": "XXL",
+        "stock": 7
+      }
+    ],
+    "isFreeDelivery": false
+  },
+  {
+    "_id": "var-7-2",
+    "parent": "par-7",
+    "name": "Acid-Wash Archival Graphic Tee - Terracotta Clay",
+    "slug": "acid-wash-archival-graphic-tee-terracotta-clay",
+    "color": "#9C5241",
+    "colorName": "Terracotta Clay",
+    "basePrice": 1499,
+    "salePrice": 1199,
+    "discount": 20,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%2088%20C172%20104%20228%20104%20245%2088%20L322%20122%20L302%20184%20L268%20172%20L268%20318%20L132%20318%20L132%20172%20L98%20184%20L78%20122%20Z%22%20fill%3D%22%239C5241%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%239C5241%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%239C5241%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3ETerracotta%20Clay%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_droptail_tee_1796915855518.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "size": "M",
+        "stock": 15
+      },
+      {
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "size": "XL",
+        "stock": 3
+      }
+    ],
+    "isFreeDelivery": false
+  },
+  {
+    "_id": "var-7-3",
+    "parent": "par-7",
+    "name": "Acid-Wash Archival Graphic Tee - Faded Cobalt",
+    "slug": "acid-wash-archival-graphic-tee-faded-cobalt",
+    "color": "#3B5580",
+    "colorName": "Faded Cobalt",
+    "basePrice": 1499,
+    "salePrice": 1349,
+    "discount": 10,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M155%2088%20C172%20104%20228%20104%20245%2088%20L322%20122%20L302%20184%20L268%20172%20L268%20318%20L132%20318%20L132%20172%20L98%20184%20L78%20122%20Z%22%20fill%3D%22%233B5580%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%233B5580%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%233B5580%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EFaded%20Cobalt%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_droptail_tee_1796915855518.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 13
+      },
+      {
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "isFreeDelivery": false
+  },
+  {
+    "_id": "var-8-1",
+    "parent": "par-8",
+    "name": "Wide-Leg Carpenter Denim - Vintage Indigo",
+    "slug": "wide-leg-carpenter-denim-vintage-indigo",
+    "color": "#364C6E",
+    "colorName": "Vintage Indigo",
+    "basePrice": 3499,
+    "salePrice": 2974,
+    "discount": 15,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M130%2078%20L270%2078%20L286%20322%20L222%20322%20L200%20178%20L178%20322%20L114%20322%20Z%22%20fill%3D%22%23364C6E%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23364C6E%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23364C6E%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EVintage%20Indigo%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_cargo_joggers_1796915855198.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-8-2",
+    "parent": "par-8",
+    "name": "Wide-Leg Carpenter Denim - Washed Charcoal",
+    "slug": "wide-leg-carpenter-denim-washed-charcoal",
+    "color": "#2A2B2F",
+    "colorName": "Washed Charcoal",
+    "basePrice": 3499,
+    "salePrice": 3149,
+    "discount": 10,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M130%2078%20L270%2078%20L286%20322%20L222%20322%20L200%20178%20L178%20322%20L114%20322%20Z%22%20fill%3D%22%232A2B2F%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%232A2B2F%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%232A2B2F%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EWashed%20Charcoal%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_cargo_joggers_1796915855198.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "size": "XL",
+        "stock": 3
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-9-1",
+    "parent": "par-9",
+    "name": "Cropped Zip-Up Studio Hoodie - Oatmeal Melange",
+    "slug": "cropped-zip-up-studio-hoodie-oatmeal-melange",
+    "color": "#D9D2C5",
+    "colorName": "Oatmeal Melange",
+    "basePrice": 2699,
+    "salePrice": 2159,
+    "discount": 20,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%2095%20C145%2072%20175%2062%20200%2062%20C225%2062%20255%2072%20255%2095%20L305%20118%20L332%20230%20L295%20240%20L278%20165%20L278%20320%20L122%20320%20L122%20165%20L105%20240%20L68%20230%20L95%20118%20Z%22%20fill%3D%22%23D9D2C5%22%20stroke%3D%22%2327272A%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23D9D2C5%22%20stroke%3D%22%2327272A%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23D9D2C5%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%2318181B%22%3EOatmeal%20Melange%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_oversized_hoodie_1796915854382.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "size": "M",
+        "stock": 17
+      },
+      {
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-9-2",
+    "parent": "par-9",
+    "name": "Cropped Zip-Up Studio Hoodie - Espresso",
+    "slug": "cropped-zip-up-studio-hoodie-espresso",
+    "color": "#3B2B26",
+    "colorName": "Espresso",
+    "basePrice": 2699,
+    "salePrice": 2429,
+    "discount": 10,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%2095%20C145%2072%20175%2062%20200%2062%20C225%2062%20255%2072%20255%2095%20L305%20118%20L332%20230%20L295%20240%20L278%20165%20L278%20320%20L122%20320%20L122%20165%20L105%20240%20L68%20230%20L95%20118%20Z%22%20fill%3D%22%233B2B26%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%233B2B26%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%233B2B26%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EEspresso%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_oversized_hoodie_1796915854382.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-9-3",
+    "parent": "par-9",
+    "name": "Cropped Zip-Up Studio Hoodie - Muted Sage",
+    "slug": "cropped-zip-up-studio-hoodie-muted-sage",
+    "color": "#7E8C7D",
+    "colorName": "Muted Sage",
+    "basePrice": 2699,
+    "salePrice": 2429,
+    "discount": 10,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M145%2095%20C145%2072%20175%2062%20200%2062%20C225%2062%20255%2072%20255%2095%20L305%20118%20L332%20230%20L295%20240%20L278%20165%20L278%20320%20L122%20320%20L122%20165%20L105%20240%20L68%20230%20L95%20118%20Z%22%20fill%3D%22%237E8C7D%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%237E8C7D%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%237E8C7D%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EMuted%20Sage%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_oversized_hoodie_1796915854382.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "size": "L",
+        "stock": 2
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-10-1",
+    "parent": "par-10",
+    "name": "Monsoon Shell Windbreaker - Storm Slate",
+    "slug": "monsoon-shell-windbreaker-storm-slate",
+    "color": "#3B424D",
+    "colorName": "Storm Slate",
+    "basePrice": 3999,
+    "salePrice": 3599,
+    "discount": 10,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%2082%20L250%2082%20L318%20118%20L334%20238%20L294%20246%20L276%20162%20L276%20318%20L124%20318%20L124%20162%20L106%20246%20L66%20238%20L82%20118%20Z%22%20fill%3D%22%233B424D%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%233B424D%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%233B424D%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3EStorm%20Slate%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_varsity_jacket_1796915856700.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "size": "M",
+        "stock": 20
+      },
+      {
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "size": "XL",
+        "stock": 10
+      }
+    ],
+    "isFreeDelivery": true
+  },
+  {
+    "_id": "var-10-2",
+    "parent": "par-10",
+    "name": "Monsoon Shell Windbreaker - Signal Ochre",
+    "slug": "monsoon-shell-windbreaker-signal-ochre",
+    "color": "#C2842D",
+    "colorName": "Signal Ochre",
+    "basePrice": 3999,
+    "salePrice": 3999,
+    "discount": 0,
+    "images": [
+      "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23F4F3EF%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2212%22%20fill%3D%22%23ECEAE4%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M150%2082%20L250%2082%20L318%20118%20L334%20238%20L294%20246%20L276%20162%20L276%20318%20L124%20318%20L124%20162%20L106%20246%20L66%20238%20L82%20118%20Z%22%20fill%3D%22%23C2842D%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22332%22%20cy%3D%2264%22%20r%3D%2214%22%20fill%3D%22%23C2842D%22%20stroke%3D%22%23E4E4E7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2238%22%20y%3D%22336%22%20width%3D%22160%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22%23C2842D%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2248%22%20y%3D%22352%22%20font-family%3D%22sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23F4F4F5%22%3ESignal%20Ochre%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "/src/assets/images/product_varsity_jacket_1796915856700.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": [
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "isFreeDelivery": true
+  }
+]

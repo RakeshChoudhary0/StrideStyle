@@ -1,0 +1,38 @@
+[
+  {
+    "id": "notif-1",
+    "type": "order",
+    "title": "New order #SS-2401 received",
+    "description": "Prepaid UPI order ready for warehouse packing.",
+    "href": "/orders/SS-2401",
+    "isRead": false,
+    "createdAt": "2026-12-10T09:50:00.000Z"
+  },
+  {
+    "id": "notif-2",
+    "type": "low_stock",
+    "title": "Low stock: Heavyweight Oversized Hoodie",
+    "description": "Pitch Black (Size L) has only 3 units remaining; XXL is out of stock.",
+    "href": "/inventory",
+    "isRead": false,
+    "createdAt": "2026-12-10T08:15:00.000Z"
+  },
+  {
+    "id": "notif-3",
+    "type": "order",
+    "title": "New order #SS-2403 received",
+    "description": "Card payment verified · Express BlueDart dispatch.",
+    "href": "/orders/SS-2403",
+    "isRead": false,
+    "createdAt": "2026-12-10T06:40:00.000Z"
+  },
+  {
+    "id": "notif-4",
+    "type": "low_stock",
+    "title": "Low stock: Studio Wool Varsity Bomber",
+    "description": "Onyx & Cream (Size XL) has 2 units remaining.",
+    "href": "/inventory",
+    "isRead": true,
+    "createdAt": "2026-12-09T17:30:00.000Z"
+  }
+]

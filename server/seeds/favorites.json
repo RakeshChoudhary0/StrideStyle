@@ -1,0 +1,50 @@
+[
+  {
+    "id": "fav-1",
+    "userId": "cust-1",
+    "productId": "par-1",
+    "createdAt": "2026-11-12T10:00:00.000Z"
+  },
+  {
+    "id": "fav-2",
+    "userId": "cust-1",
+    "productId": "par-4",
+    "createdAt": "2026-11-18T14:20:00.000Z"
+  },
+  {
+    "id": "fav-3",
+    "userId": "cust-2",
+    "productId": "par-3",
+    "createdAt": "2026-11-20T09:10:00.000Z"
+  },
+  {
+    "id": "fav-4",
+    "userId": "cust-2",
+    "productId": "par-9",
+    "createdAt": "2026-11-25T16:40:00.000Z"
+  },
+  {
+    "id": "fav-5",
+    "userId": "cust-3",
+    "productId": "par-2",
+    "createdAt": "2026-12-01T12:00:00.000Z"
+  },
+  {
+    "id": "fav-6",
+    "userId": "cust-4",
+    "productId": "par-7",
+    "createdAt": "2026-12-02T11:30:00.000Z"
+  },
+  {
+    "id": "fav-7",
+    "userId": "cust-5",
+    "productId": "par-1",
+    "createdAt": "2026-12-04T15:15:00.000Z"
+  },
+  {
+    "id": "fav-8",
+    "userId": "cust-5",
+    "productId": "par-8",
+    "createdAt": "2026-12-05T18:05:00.000Z"
+  }
+]

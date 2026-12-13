@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:16
+    container_name: stride-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: stride
+      POSTGRES_PASSWORD: stride
+      POSTGRES_DB: stride
+    ports:
+      - "5432:5432"
+    volumes:
+      - stride-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U stride -d stride"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+volumes:
+  stride-db-data:
