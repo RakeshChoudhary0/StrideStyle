@@ -1,9 +1,14 @@
 import { randomUUID } from 'node:crypto';
 import Fastify, { type FastifyInstance, type FastifyServerOptions } from 'fastify';
+import { registerAuthGuards } from './auth/guards.js';
+import { createConsoleMailer, createUnconfiguredMailer, type Mailer } from './auth/mailer.js';
 import { loadEnv, type Env } from './config/env.js';
 import type { DbHealthCheck } from './db/client.js';
+import type { AppDatabase } from './db/types.js';
 import { registerErrorHandler } from './plugins/error-handler.js';
+import { registerCsrfProtection } from './plugins/csrf.js';
 import { registerPlugins } from './plugins/index.js';
+import { authRoutes } from './routes/auth.js';
 import { healthRoutes } from './routes/health.js';
 
 export const API_PREFIX = '/api/v1';
@@ -13,6 +18,10 @@ export interface BuildAppOptions {
   env?: Env;
   /** Database probe for GET /health. Wired in index.ts against the real pool. */
   dbHealthCheck: DbHealthCheck;
+  /** Drizzle handle used by services. */
+  db: AppDatabase;
+  /** Defaults to the console driver; deployments inject a real transport. */
+  mailer?: Mailer;
 }
 
 /** Fields that must never reach the logs. */
@@ -61,9 +70,28 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
   await registerPlugins(app, env);
   registerErrorHandler(app, env);
 
+  // CSRF first, then decorators, then routes: hooks and decorators must exist
+  // before a route can reference them.
+  registerCsrfProtection(app);
+  registerAuthGuards(app, { db: options.db, cookieSecure: env.COOKIE_SECURE });
+
+  const mailer =
+    options.mailer ??
+    (env.NODE_ENV === 'production'
+      ? createUnconfiguredMailer()
+      : createConsoleMailer((message) => app.log.info(message)));
+
   await app.register(healthRoutes, {
     prefix: API_PREFIX,
     dbHealthCheck: options.dbHealthCheck,
+  });
+
+  await app.register(authRoutes, {
+    prefix: `${API_PREFIX}/auth`,
+    db: options.db,
+    mailer,
+    dashboardUrl: env.FRONTEND_URL,
+    cookieSecure: env.COOKIE_SECURE,
   });
 
   return app;

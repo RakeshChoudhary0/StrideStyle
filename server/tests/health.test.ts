@@ -1,8 +1,9 @@
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterAll, afterEach, describe, expect, it } from 'vitest';
 import type { FastifyInstance } from 'fastify';
 import { buildApp } from '../src/app.js';
 import type { Env } from '../src/config/env.js';
 import type { DbHealth } from '../src/db/client.js';
+import { createTestDatabase } from './helpers/db.js';
 
 const testEnv: Env = {
   NODE_ENV: 'test',
@@ -10,6 +11,7 @@ const testEnv: Env = {
   DATABASE_URL: 'postgres://stride:stride@localhost:5432/stride',
   SESSION_SECRET: 'test-session-secret-with-at-least-32-characters',
   CORS_ORIGIN: ['http://localhost:3000'],
+  FRONTEND_URL: 'http://localhost:3000',
   COOKIE_SECURE: false,
   UPLOAD_DRIVER: 'local',
   LOG_LEVEL: 'silent',
@@ -17,14 +19,23 @@ const testEnv: Env = {
 };
 
 let app: FastifyInstance | undefined;
+const db = createTestDatabase();
 
 afterEach(async () => {
   await app?.close();
   app = undefined;
 });
 
+afterAll(async () => {
+  await db.close();
+});
+
 async function startApp(dbHealth: DbHealth = { up: true }): Promise<FastifyInstance> {
-  app = await buildApp({ env: testEnv, dbHealthCheck: async () => dbHealth });
+  app = await buildApp({
+    env: testEnv,
+    db: db.db,
+    dbHealthCheck: async () => dbHealth,
+  });
   return app;
 }
 

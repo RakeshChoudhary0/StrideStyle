@@ -31,7 +31,7 @@ export const LoginPage: React.FC = () => {
   const [mode, setMode] = React.useState<"login" | "forgot">("login");
 
   // Forgot password state
-  const [forgotEmail, setForgotEmail] = React.useState("admin@stridestyle.com");
+  const [forgotEmail, setForgotEmail] = React.useState("");
   const [forgotLoading, setForgotLoading] = React.useState(false);
   const [forgotSent, setForgotSent] = React.useState(false);
   const [forgotError, setForgotError] = React.useState<string | null>(null);
@@ -43,7 +43,7 @@ export const LoginPage: React.FC = () => {
   } = useForm<LoginFormValues>({
     resolver: zodResolver(loginSchema),
     defaultValues: {
-      email: "admin@stridestyle.com",
+      email: "",
       password: "",
     },
   });
@@ -55,8 +55,8 @@ export const LoginPage: React.FC = () => {
   const onSubmit = async (values: LoginFormValues) => {
     setServerError(null);
     try {
-      const admin = await loginAdmin(values.email, values.password);
-      setAuthSession(admin, rememberMe);
+      const admin = await loginAdmin(values.email, values.password, rememberMe);
+      setAuthSession(admin);
       toast.success(`Welcome back, ${admin.name}`);
       navigate(from, { replace: true });
     } catch (err) {
@@ -154,7 +154,7 @@ export const LoginPage: React.FC = () => {
                     type="email"
                     autoComplete="email"
                     leftIcon={<Mail className="h-4 w-4" />}
-                    placeholder="admin@stridestyle.com"
+                    placeholder="you@company.com"
                     error={errors.email?.message}
                     {...register("email")}
                   />
@@ -221,15 +221,6 @@ export const LoginPage: React.FC = () => {
                   Sign In
                 </Button>
               </form>
-
-              <div className="mt-6 rounded-[10px] border border-[var(--border-subtle)] bg-[var(--bg-muted)]/60 p-3.5 text-xs text-[var(--text-secondary)]">
-                <p className="font-medium text-[var(--text-primary)]">
-                  Demo Administrator Credentials
-                </p>
-                <p className="mt-1 font-mono text-[11px]">
-                  Email: admin@stridestyle.com · Password: admin123
-                </p>
-              </div>
             </div>
           ) : (
             <div>

@@ -1,16 +1,19 @@
+import { drizzle } from 'drizzle-orm/postgres-js';
 import { buildApp } from './app.js';
 import { loadEnv } from './config/env.js';
 import { createDatabase, createDbHealthCheck } from './db/client.js';
+import * as schema from './db/schema/index.js';
 
 const SHUTDOWN_SIGNALS = ['SIGINT', 'SIGTERM'] as const;
 
 async function main(): Promise<void> {
   const env = loadEnv();
-  const db = createDatabase(env.DATABASE_URL);
-  const app = await buildApp({ env, dbHealthCheck: createDbHealthCheck(db) });
+  const client = createDatabase(env.DATABASE_URL);
+  const db = drizzle(client, { schema });
+  const app = await buildApp({ env, db, dbHealthCheck: createDbHealthCheck(client) });
 
   app.addHook('onClose', async () => {
-    await db.end({ timeout: 5 });
+    await client.end({ timeout: 5 });
   });
 
   for (const signal of SHUTDOWN_SIGNALS) {

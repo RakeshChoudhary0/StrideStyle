@@ -7,4 +7,5 @@ coverage/
 .env*
 !.env.example
 server/AGENTS.md
-AGENTS.md
+AGENTS.mdgit check-ignore -v AGENTS.md
+git check-ignore -v server/AGENTS.md

@@ -11,7 +11,6 @@ import { initialCategories, initialParents, initialVariants } from "@/mocks/cata
 import { initialAddresses, initialFavorites, initialUsers } from "@/mocks/customers";
 import { initialOrderHistory, initialOrderItems, initialOrders } from "@/mocks/orders";
 import {
-  initialAdminUser,
   initialCoupons,
   initialNotifications,
   initialSettings,
@@ -43,23 +42,23 @@ import type {
   User,
 } from "@/types";
 import { slugify } from "@/lib/utils";
+import { request } from "@/services/http";
+
+export { BASE_URL } from "@/services/http";
 
 /**
- * Base URL for the future StrideStyle REST API backend.
- * Currently all service functions operate against an in-memory store populated
- * from /src/mocks so mutations persist during the active session.
- * Replace each function body with `fetch(`${BASE_URL}/...`)` when connecting to production.
+ * Auth is live against the REST API. Every other service function below still
+ * operates on the in-memory store populated from /src/mocks, and will be moved
+ * to `request(...)` module by module.
  */
-export const BASE_URL = "/api/v1";
 
 const sleep = (ms?: number) =>
   new Promise<void>((resolve) =>
     setTimeout(resolve, ms ?? 280 + Math.floor(Math.random() * 200))
   );
 
-// In-memory mutable state store
+// In-memory mutable state store (mock-backed modules only)
 const store = {
-  admin: { ...initialAdminUser } as AdminUser,
   categories: initialCategories.map((c) => ({ ...c })) as Category[],
   parents: initialParents.map((p) => ({
     ...p,
@@ -110,43 +109,65 @@ function pctChange(current: number, previous: number): number {
   return Number((((current - previous) / previous) * 100).toFixed(1));
 }
 
-// ==================== AUTH ====================
+// ==================== AUTH (live API) ====================
 
 export async function loginAdmin(
   email: string,
-  password: string
+  password: string,
+  rememberMe = false
 ): Promise<AdminUser> {
-  await sleep(450);
-  if (
-    email.trim().toLowerCase() === "admin@stridestyle.com" &&
-    password === "admin123"
-  ) {
-    return { ...store.admin };
-  }
-  throw new Error("Invalid email or password. Use admin@stridestyle.com / admin123.");
+  return request<AdminUser>("/auth/login", {
+    method: "POST",
+    body: { email, password, rememberMe },
+  });
+}
+
+export async function logoutAdmin(): Promise<void> {
+  return request<void>("/auth/logout", { method: "POST" });
+}
+
+export async function getMe(): Promise<AdminUser> {
+  // Boot-time session probe. A 401 here just means "nobody is signed in", so
+  // it must never trigger the global redirect to /login: the operator may be
+  // opening a public page such as /reset-password?token=...
+  return request<AdminUser>("/auth/me", { skipUnauthorizedRedirect: true });
 }
 
 export async function requestPasswordReset(email: string): Promise<{ message: string }> {
-  await sleep(400);
-  if (!email.includes("@")) {
-    throw new Error("Please enter a valid email address.");
-  }
-  return {
-    message: `Password reset instructions sent to ${email}`,
-  };
+  return request<{ message: string }>("/auth/forgot-password", {
+    method: "POST",
+    body: { email },
+  });
+}
+
+export async function resetPassword(
+  token: string,
+  newPassword: string
+): Promise<void> {
+  return request<void>("/auth/reset-password", {
+    method: "POST",
+    body: { token, newPassword },
+  });
+}
+
+export async function changePassword(
+  currentPassword: string,
+  newPassword: string
+): Promise<void> {
+  return request<void>("/auth/change-password", {
+    method: "POST",
+    body: { currentPassword, newPassword },
+  });
 }
 
 export async function updateAdminProfile(payload: {
   name: string;
   email: string;
 }): Promise<AdminUser> {
-  await sleep(320);
-  store.admin = {
-    ...store.admin,
-    name: payload.name,
-    email: payload.email,
-  };
-  return { ...store.admin };
+  return request<AdminUser>("/auth/profile", {
+    method: "PATCH",
+    body: payload,
+  });
 }
 
 // ==================== DASHBOARD ====================

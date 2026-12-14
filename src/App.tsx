@@ -1,10 +1,13 @@
+import * as React from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "sonner";
 import { useAppStore } from "@/store/useAppStore";
+import { PUBLIC_ROUTES, type PublicRoute } from "@/lib/routes";
 import { ErrorBoundary } from "@/components/layout/ErrorBoundary";
 import { ProtectedRoute } from "@/components/layout/AppLayout";
 import { LoginPage } from "@/pages/LoginPage";
+import { ResetPasswordPage } from "@/pages/ResetPasswordPage";
 import { DashboardPage } from "@/pages/DashboardPage";
 import { ProductsPage } from "@/pages/ProductsPage";
 import { ProductFormPage } from "@/pages/ProductFormPage";
@@ -29,15 +32,33 @@ const queryClient = new QueryClient({
   },
 });
 
+/**
+ * Public pages keyed by route. PUBLIC_ROUTES is the single list shared with
+ * http.ts's 401 handler; adding a route there breaks this map until an element
+ * is supplied, so the two can never drift apart.
+ */
+const publicPageElements: Record<PublicRoute, React.ReactElement> = {
+  "/login": <LoginPage />,
+  "/reset-password": <ResetPasswordPage />,
+};
+
 export default function App() {
   const theme = useAppStore((s) => s.theme);
+  const initializeAuth = useAppStore((s) => s.initializeAuth);
+
+  React.useEffect(() => {
+    void initializeAuth();
+  }, [initializeAuth]);
 
   return (
     <ErrorBoundary>
       <QueryClientProvider client={queryClient}>
         <BrowserRouter>
           <Routes>
-            <Route path="/login" element={<LoginPage />} />
+            {/* Public: rendered immediately, without waiting on the auth check. */}
+            {PUBLIC_ROUTES.map((path) => (
+              <Route key={path} path={path} element={publicPageElements[path]} />
+            ))}
             <Route element={<ProtectedRoute />}>
               <Route path="/" element={<DashboardPage />} />
               <Route path="/products" element={<ProductsPage />} />

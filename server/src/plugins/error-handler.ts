@@ -40,6 +40,9 @@ export function registerErrorHandler(app: FastifyInstance, env: Env): void {
       } else {
         request.log.warn(logPayload, 'request rejected');
       }
+      if (error.headers) {
+        reply.headers(error.headers);
+      }
       return reply.status(error.statusCode).send(
         errorEnvelope({
           code: error.code,

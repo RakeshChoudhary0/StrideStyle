@@ -4,6 +4,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Moon, Sun, UploadCloud } from "lucide-react";
 import { toast } from "sonner";
 import {
+  changePassword,
   getSettings,
   updateAdminProfile,
   updateSettings,
@@ -72,6 +73,26 @@ export const SettingsPage: React.FC = () => {
       updateAdminUser(updatedAdmin);
       toast.success("Administrator profile updated");
     },
+    onError: (error) => {
+      toast.error(
+        error instanceof Error ? error.message : "Unable to update profile."
+      );
+    },
+  });
+
+  const changePasswordMutation = useMutation({
+    mutationFn: () => changePassword(currentPw, newPw),
+    onSuccess: () => {
+      setCurrentPw("");
+      setNewPw("");
+      setConfirmPw("");
+      toast.success("Password updated successfully");
+    },
+    onError: (error) => {
+      toast.error(
+        error instanceof Error ? error.message : "Unable to change password."
+      );
+    },
   });
 
   const handleTabChange = (val: string) => {
@@ -82,18 +103,15 @@ export const SettingsPage: React.FC = () => {
 
   const handlePasswordChange = (e: React.FormEvent) => {
     e.preventDefault();
-    if (newPw.length < 6) {
-      toast.error("New password must be at least 6 characters");
+    if (newPw.length < 10) {
+      toast.error("New password must be at least 10 characters");
       return;
     }
     if (newPw !== confirmPw) {
       toast.error("Passwords do not match");
       return;
     }
-    setCurrentPw("");
-    setNewPw("");
-    setConfirmPw("");
-    toast.success("Password updated successfully");
+    changePasswordMutation.mutate();
   };
 
   if (isLoading || !form) {
@@ -452,6 +470,7 @@ export const SettingsPage: React.FC = () => {
                     type="password"
                     value={newPw}
                     onChange={(e) => setNewPw(e.target.value)}
+                    minLength={10}
                     required
                   />
                 </div>
@@ -464,7 +483,11 @@ export const SettingsPage: React.FC = () => {
                     required
                   />
                 </div>
-                <Button type="submit" variant="outline">
+                <Button
+                  type="submit"
+                  variant="outline"
+                  isLoading={changePasswordMutation.isPending}
+                >
                   Update Password
                 </Button>
               </form>

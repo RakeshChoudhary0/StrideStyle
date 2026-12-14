@@ -46,6 +46,13 @@ const envSchema = z
           .map((origin) => origin.trim())
           .filter((origin) => origin.length > 0),
       ),
+    /**
+     * Public origin of the admin dashboard. Reset emails link here, so it must
+     * be the origin the browser actually loads the app from. Kept separate from
+     * CORS_ORIGIN: the allowlist may hold extra origins (e.g. a preview host),
+     * and the API host is not where the reset page lives.
+     */
+    FRONTEND_URL: z.string().url().default('http://localhost:3000'),
     COOKIE_SECURE: booleanFromString('false'),
     UPLOAD_DRIVER: z.enum(['local', 's3']).default('local'),
     LOG_LEVEL: z.enum(LOG_LEVELS).default('info'),
