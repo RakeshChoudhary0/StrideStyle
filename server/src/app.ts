@@ -9,7 +9,9 @@ import { registerErrorHandler } from './plugins/error-handler.js';
 import { registerCsrfProtection } from './plugins/csrf.js';
 import { registerPlugins } from './plugins/index.js';
 import { authRoutes } from './routes/auth.js';
+import { categoryRoutes } from './routes/categories.js';
 import { healthRoutes } from './routes/health.js';
+import { productRoutes } from './routes/products.js';
 
 export const API_PREFIX = '/api/v1';
 
@@ -92,6 +94,16 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
     mailer,
     dashboardUrl: env.FRONTEND_URL,
     cookieSecure: env.COOKIE_SECURE,
+  });
+
+  await app.register(categoryRoutes, {
+    prefix: `${API_PREFIX}/categories`,
+    db: options.db,
+  });
+
+  await app.register(productRoutes, {
+    prefix: `${API_PREFIX}/products`,
+    db: options.db,
   });
 
   return app;

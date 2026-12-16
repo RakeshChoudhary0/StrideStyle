@@ -26,6 +26,7 @@ import type { PgColumn, PgTable, PgUpdateSetSource } from 'drizzle-orm/pg-core';
 import { drizzle, type PostgresJsDatabase } from 'drizzle-orm/postgres-js';
 import postgres from 'postgres';
 import { loadEnv } from '../config/env.js';
+import { buildSku } from '../domain/sku.js';
 import * as schema from './schema/index.js';
 import {
   addresses,
@@ -332,37 +333,9 @@ export function resolveSeedConfig(input: SeedEnvInput): SeedConfig {
   return { adminEmail, adminPassword, demoUsers: input.SEED_DEMO_USERS === true };
 }
 
-/**
- * `{PARENTSLUG first 6}-{COLOR first 3}-{SIZE}`, uppercased and stripped of
- * punctuation, with -2/-3/... appended on collision so seeding never fails.
- *
- * The colour part comes from `colorName`, not the stored `color` column: that
- * column holds a hex swatch ("#141416"), which would produce an unreadable SKU.
- */
-export function buildSku(
-  parentSlug: string,
-  colorName: string,
-  size: string,
-  used: Set<string>,
-): string {
-  const parent = alphanumeric(parentSlug).slice(0, 6);
-  const color = alphanumeric(colorName).slice(0, 3);
-  const base = `${parent}-${color}-${alphanumeric(size)}`;
-
-  let sku = base;
-  let suffix = 2;
-  while (used.has(sku)) {
-    sku = `${base}-${suffix}`;
-    suffix += 1;
-  }
-
-  used.add(sku);
-  return sku;
-}
-
-function alphanumeric(value: string): string {
-  return value.replace(/[^a-zA-Z0-9]/g, '').toUpperCase();
-}
+// buildSku moved to ../domain/sku.ts so the product service shares it. Kept
+// exported here because seed tests import it from this module.
+export { buildSku };
 
 /**
  * argon2id with the library defaults (m=19 MiB, t=2, p=1); Argon2id is

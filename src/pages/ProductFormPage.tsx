@@ -42,6 +42,9 @@ const variantSchema = z.object({
       size: z.string(),
       enabled: z.boolean(),
       stock: z.coerce.number().min(0, "Min 0"),
+      // Stock this size had when the product was loaded; undefined for sizes
+      // and variants that did not exist yet, so they never send it.
+      loadedStock: z.number().optional(),
     })
   ),
 });
@@ -154,6 +157,7 @@ export const ProductFormPage: React.FC = () => {
               size: sz,
               enabled: Boolean(match),
               stock: match ? match.stock : 0,
+              loadedStock: match ? match.stock : undefined,
             };
           }),
         })),
@@ -208,17 +212,33 @@ export const ProductFormPage: React.FC = () => {
         isFeatured: values.isFeatured,
         status: overrideStatus ?? values.status,
         isFreeDelivery: values.isFreeDelivery,
-        variants: values.variants.map((v) => ({
-          _id: v._id,
-          color: v.color,
-          colorName: v.colorName,
-          basePrice: Number(v.basePrice),
-          discount: Number(v.discount),
-          images: v.images,
-          stock: v.sizes
-            .filter((s) => s.enabled)
-            .map((s) => ({ size: s.size, stock: Number(s.stock) })),
-        })),
+        variants: values.variants.map((v) => {
+          const enabledSizes = v.sizes.filter((s) => s.enabled);
+          const isExistingVariant = Boolean(v._id && !v._id.startsWith("temp-"));
+          // Only sizes that were already loaded carry a baseline; the server
+          // uses it to apply an edit instead of overwriting newer stock.
+          const loadedStock = isExistingVariant
+            ? Object.fromEntries(
+                enabledSizes
+                  .filter((s) => s.loadedStock !== undefined)
+                  .map((s) => [s.size, Number(s.loadedStock)])
+              )
+            : {};
+
+          return {
+            _id: v._id,
+            color: v.color,
+            colorName: v.colorName,
+            basePrice: Number(v.basePrice),
+            discount: Number(v.discount),
+            images: v.images,
+            stock: enabledSizes.map((s) => ({
+              size: s.size,
+              stock: Number(s.stock),
+            })),
+            ...(Object.keys(loadedStock).length > 0 ? { loadedStock } : {}),
+          };
+        }),
       };
       if (isEdit && id) {
         return updateProductGroup(id, payload);

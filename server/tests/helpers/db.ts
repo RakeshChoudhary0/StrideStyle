@@ -36,9 +36,11 @@ export function getTestDatabaseUrl(): string {
   return env.DATABASE_URL_TEST;
 }
 
-export function createTestDatabase(): TestContext {
+export function createTestDatabase(options: { max?: number } = {}): TestContext {
   const client = postgres(getTestDatabaseUrl(), {
-    max: 1,
+    // Concurrency tests need more than one connection; the default stays 1 so
+    // ordinary suites cannot accidentally pile up idle sessions.
+    max: options.max ?? 1,
     onnotice: () => {
       /* migration notices are noise in test output */
     },

@@ -41,7 +41,6 @@ import type {
   StoreSettings,
   User,
 } from "@/types";
-import { slugify } from "@/lib/utils";
 import { request } from "@/services/http";
 
 export { BASE_URL } from "@/services/http";
@@ -425,66 +424,23 @@ export interface GetProductsParams {
 export async function getProducts(
   params: GetProductsParams = {}
 ): Promise<ProductGroupWithVariants[]> {
-  await sleep(300);
-  const threshold = store.settings.lowStockThreshold;
-  const results: ProductGroupWithVariants[] = [];
-
-  for (const parent of store.parents) {
-    const variants = store.variants.filter((v) => v.parent === parent._id);
-    const totalStock = variants.reduce(
-      (sum, v) => sum + v.stock.reduce((sSum, entry) => sSum + entry.stock, 0),
-      0
-    );
-    const hasLow = variants.some((v) =>
-      v.stock.some((entry) => entry.stock > 0 && entry.stock <= threshold)
-    );
-    const hasOut = variants.some((v) => v.stock.some((entry) => entry.stock === 0));
-
-    if (params.search) {
-      const q = params.search.toLowerCase();
-      const matchParent =
-        parent.name.toLowerCase().includes(q) ||
-        parent.parentSlug.toLowerCase().includes(q) ||
-        parent.style.toLowerCase().includes(q);
-      const matchVariant = variants.some((v) =>
-        v.colorName.toLowerCase().includes(q)
-      );
-      if (!matchParent && !matchVariant) continue;
-    }
-
-    if (params.categorySlug && params.categorySlug !== "all" && parent.categorySlug !== params.categorySlug) {
-      continue;
-    }
-    if (params.gender && params.gender !== "all" && parent.gender !== params.gender) {
-      continue;
-    }
-    if (params.type && params.type !== "all" && parent.type !== params.type) {
-      continue;
-    }
-    if (params.featured === "featured" && !parent.isFeatured) continue;
-    if (params.featured === "standard" && parent.isFeatured) continue;
-    if (params.status && params.status !== "all" && parent.status !== params.status) continue;
-
-    if (params.stockStatus === "out" && totalStock > 0 && !hasOut) continue;
-    if (params.stockStatus === "low" && !hasLow) continue;
-    if (params.stockStatus === "in_stock" && totalStock === 0) continue;
-
-    results.push({ parent, variants });
-  }
-
-  return results.sort(
-    (a, b) => b.parent.createdAt.getTime() - a.parent.createdAt.getTime()
-  );
+  return request<ProductGroupWithVariants[]>("/products", {
+    query: {
+      search: params.search,
+      categorySlug: params.categorySlug,
+      gender: params.gender,
+      type: params.type,
+      stockStatus: params.stockStatus,
+      featured: params.featured,
+      status: params.status,
+    },
+  });
 }
 
 export async function getProductGroup(
   id: string
 ): Promise<ProductGroupWithVariants> {
-  await sleep(280);
-  const parent = store.parents.find((p) => p._id === id);
-  if (!parent) throw new Error("Product not found");
-  const variants = store.variants.filter((v) => v.parent === id);
-  return { parent, variants };
+  return request<ProductGroupWithVariants>(`/products/${encodeURIComponent(id)}`);
 }
 
 export interface SaveProductPayload {
@@ -506,154 +462,59 @@ export interface SaveProductPayload {
     discount: number;
     images: string[];
     stock: { size: string; stock: number }[];
+    /**
+     * Stock per size as it was when the form was loaded, keyed by size. The
+     * server writes existing sizes as a delta from this, so an order placed
+     * while the form was open is not reverted. Omit for new sizes/variants.
+     */
+    loadedStock?: Record<string, number>;
   }>;
 }
 
 export async function createProductGroup(
   payload: SaveProductPayload
 ): Promise<ProductGroupWithVariants> {
-  await sleep(420);
-  const parentId = `par-${Date.now()}`;
-  const parentSlug = payload.parentSlug || slugify(payload.name);
-
-  const newVariants: ProductType[] = payload.variants.map((v, i) => {
-    const salePrice = Math.round(v.basePrice * (1 - v.discount / 100));
-    const variantSlug = `${parentSlug}-${slugify(v.colorName || `color-${i + 1}`)}`;
-    return {
-      _id: `var-${Date.now()}-${i}`,
-      parent: parentId,
-      name: `${payload.name} - ${v.colorName}`,
-      slug: variantSlug,
-      color: v.color,
-      colorName: v.colorName,
-      basePrice: v.basePrice,
-      salePrice,
-      discount: v.discount,
-      images: v.images,
-      sizes: v.stock.map((s) => s.size),
-      stock: v.stock,
-      isFreeDelivery: payload.isFreeDelivery,
-    };
+  return request<ProductGroupWithVariants>("/products", {
+    method: "POST",
+    body: payload,
   });
-
-  const newParent: ParentType = {
-    _id: parentId,
-    name: payload.name,
-    description: payload.description,
-    parentSlug,
-    categorySlug: payload.categorySlug,
-    gender: payload.gender,
-    type: payload.type,
-    style: payload.style,
-    totalColors: newVariants.map((v) => ({
-      colorName: v.colorName,
-      hex: v.color,
-      productSlug: v.slug,
-    })),
-    isFeatured: payload.isFeatured,
-    status: payload.status,
-    createdAt: new Date(),
-  };
-
-  store.parents.unshift(newParent);
-  store.variants.push(...newVariants);
-  return { parent: newParent, variants: newVariants };
 }
 
 export async function updateProductGroup(
   id: string,
   payload: SaveProductPayload
 ): Promise<ProductGroupWithVariants> {
-  await sleep(400);
-  const idx = store.parents.findIndex((p) => p._id === id);
-  if (idx === -1) throw new Error("Product not found");
-
-  const parentSlug = payload.parentSlug || slugify(payload.name);
-  const updatedVariants: ProductType[] = payload.variants.map((v, i) => {
-    const salePrice = Math.round(v.basePrice * (1 - v.discount / 100));
-    const variantSlug = `${parentSlug}-${slugify(v.colorName || `color-${i + 1}`)}`;
-    return {
-      _id: v._id && !v._id.startsWith("temp-") ? v._id : `var-${Date.now()}-${i}`,
-      parent: id,
-      name: `${payload.name} - ${v.colorName}`,
-      slug: variantSlug,
-      color: v.color,
-      colorName: v.colorName,
-      basePrice: v.basePrice,
-      salePrice,
-      discount: v.discount,
-      images: v.images,
-      sizes: v.stock.map((s) => s.size),
-      stock: v.stock,
-      isFreeDelivery: payload.isFreeDelivery,
-    };
-  });
-
-  const updatedParent: ParentType = {
-    ...store.parents[idx],
-    name: payload.name,
-    description: payload.description,
-    parentSlug,
-    categorySlug: payload.categorySlug,
-    gender: payload.gender,
-    type: payload.type,
-    style: payload.style,
-    totalColors: updatedVariants.map((v) => ({
-      colorName: v.colorName,
-      hex: v.color,
-      productSlug: v.slug,
-    })),
-    isFeatured: payload.isFeatured,
-    status: payload.status,
-  };
-
-  store.parents[idx] = updatedParent;
-  store.variants = store.variants.filter((v) => v.parent !== id).concat(updatedVariants);
-  return { parent: updatedParent, variants: updatedVariants };
+  return request<ProductGroupWithVariants>(
+    `/products/${encodeURIComponent(id)}`,
+    { method: "PUT", body: payload }
+  );
 }
 
 export async function deleteProductGroup(id: string): Promise<void> {
-  await sleep(320);
-  store.parents = store.parents.filter((p) => p._id !== id);
-  store.variants = store.variants.filter((v) => v.parent !== id);
-}
-
-export async function duplicateProductGroup(id: string): Promise<ProductGroupWithVariants> {
-  await sleep(350);
-  const source = await getProductGroup(id);
-  const copyName = `${source.parent.name} (Copy)`;
-  return createProductGroup({
-    name: copyName,
-    description: source.parent.description,
-    parentSlug: `${source.parent.parentSlug}-copy`,
-    categorySlug: source.parent.categorySlug,
-    gender: source.parent.gender,
-    type: source.parent.type,
-    style: source.parent.style,
-    isFeatured: false,
-    status: "draft",
-    isFreeDelivery: source.variants[0]?.isFreeDelivery ?? false,
-    variants: source.variants.map((v) => ({
-      color: v.color,
-      colorName: v.colorName,
-      basePrice: v.basePrice,
-      discount: v.discount,
-      images: [...v.images],
-      stock: v.stock.map((s) => ({ ...s })),
-    })),
+  return request<void>(`/products/${encodeURIComponent(id)}`, {
+    method: "DELETE",
   });
 }
 
+export async function duplicateProductGroup(id: string): Promise<ProductGroupWithVariants> {
+  return request<ProductGroupWithVariants>(
+    `/products/${encodeURIComponent(id)}/duplicate`,
+    { method: "POST" }
+  );
+}
+
 export async function toggleProductFeatured(id: string, isFeatured: boolean): Promise<void> {
-  await sleep(220);
-  const target = store.parents.find((p) => p._id === id);
-  if (target) target.isFeatured = isFeatured;
+  return request<void>(`/products/${encodeURIComponent(id)}/featured`, {
+    method: "PATCH",
+    body: { isFeatured },
+  });
 }
 
 export async function updateProductStatus(id: string, status: ProductStatus): Promise<void> {
-  await sleep(250);
-  const target = store.parents.find((p) => p._id === id);
-  if (target) target.status = status;
+  return request<void>(`/products/${encodeURIComponent(id)}/status`, {
+    method: "PATCH",
+    body: { status },
+  });
 }
 
 export async function bulkUpdateProducts(
@@ -665,29 +526,10 @@ export async function bulkUpdateProducts(
     | { type: "featured"; value: boolean }
     | { type: "discount"; percent: number }
 ): Promise<void> {
-  await sleep(380);
-  const idSet = new Set(ids);
-
-  if (action.type === "delete") {
-    store.parents = store.parents.filter((p) => !idSet.has(p._id));
-    store.variants = store.variants.filter((v) => !idSet.has(v.parent));
-    return;
-  }
-
-  for (const p of store.parents) {
-    if (!idSet.has(p._id)) continue;
-    if (action.type === "publish") p.status = "published";
-    if (action.type === "archive") p.status = "archived";
-    if (action.type === "featured") p.isFeatured = action.value;
-  }
-
-  if (action.type === "discount") {
-    for (const v of store.variants) {
-      if (!idSet.has(v.parent)) continue;
-      v.discount = action.percent;
-      v.salePrice = Math.round(v.basePrice * (1 - action.percent / 100));
-    }
-  }
+  return request<void>("/products/bulk", {
+    method: "POST",
+    body: { ids, action },
+  });
 }
 
 // ==================== CATEGORIES ====================
@@ -697,47 +539,29 @@ export interface CategoryWithCount extends Category {
 }
 
 export async function getCategories(): Promise<CategoryWithCount[]> {
-  await sleep(280);
-  return store.categories.map((cat) => ({
-    ...cat,
-    productCount: store.parents.filter((p) => p.categorySlug === cat.slug).length,
-  }));
+  return request<CategoryWithCount[]>("/categories");
 }
 
 export async function createCategory(
   data: Omit<Category, "id" | "createdAt">
 ): Promise<Category> {
-  await sleep(320);
-  const category: Category = {
-    ...data,
-    id: `cat-${Date.now()}`,
-    slug: data.slug || slugify(data.name),
-    createdAt: new Date(),
-  };
-  store.categories.push(category);
-  return category;
+  return request<Category>("/categories", { method: "POST", body: data });
 }
 
 export async function updateCategory(
   id: string,
   data: Partial<Omit<Category, "id" | "createdAt">>
 ): Promise<Category> {
-  await sleep(300);
-  const idx = store.categories.findIndex((c) => c.id === id);
-  if (idx === -1) throw new Error("Category not found");
-  const prevSlug = store.categories[idx].slug;
-  store.categories[idx] = { ...store.categories[idx], ...data };
-  if (data.slug && data.slug !== prevSlug) {
-    store.parents.forEach((p) => {
-      if (p.categorySlug === prevSlug) p.categorySlug = data.slug!;
-    });
-  }
-  return store.categories[idx];
+  return request<Category>(`/categories/${encodeURIComponent(id)}`, {
+    method: "PATCH",
+    body: data,
+  });
 }
 
 export async function deleteCategory(id: string): Promise<void> {
-  await sleep(300);
-  store.categories = store.categories.filter((c) => c.id !== id);
+  return request<void>(`/categories/${encodeURIComponent(id)}`, {
+    method: "DELETE",
+  });
 }
 
 // ==================== ORDERS ====================
