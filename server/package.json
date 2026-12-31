@@ -1,0 +1,38 @@
+{
+  "name": "stride-style-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "StrideStyle standalone Fastify 5 API (MongoDB catalog + Supabase orders)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "seed": "tsx scripts/seed.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1198.0",
+    "@aws-sdk/s3-request-presigner": "^3.1198.0",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/jwt": "^10.2.10",
+    "@fastify/rate-limit": "^10.3.0",
+    "@supabase/supabase-js": "^2.121.0",
+    "argon2": "^0.45.3",
+    "date-fns": "^4.4.0",
+    "fastify": "^5.12.10",
+    "mongoose": "^8.24.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
